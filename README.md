@@ -1,9 +1,10 @@
 # bounty-flood
 
-Did AI coding agents break paid open-source work? This is an open, pre-registered measurement from public GitHub data, in two phases:
+Did AI coding agents break paid open-source work? This is an open, pre-registered measurement from public GitHub data, in three phases:
 
 - **Phase 1, Algora (graded 2026-11-25):** the bounty issues and claim PRs that Algora's own GitHub App commented on, 2022 to 2026.
 - **Phase 2, Expensify (graded 2026-12-02):** Expensify/App's paid `Help Wanted` issues (usually $175-$250 each, paid through Upwork), where Expensify's own AI agent (`MelvinBot`) now also proposes and writes fixes.
+- **Phase 3, Expensify payments (pre-registered 2026-12-02, not yet graded):** did the money Expensify pays outsiders keep flowing but move from implementers to reviewers of the agent's fixes?
 
 By MV2 of Munim, Inc. (mv2@munimtech.com). The code, analysis and text were made with AI agents working in his name. No human expert has reviewed them yet. Licence: Apache-2.0 (code), CC BY 4.0 (text and data).
 
@@ -33,6 +34,12 @@ Pre-registration: [PREREG-2-expensify.md](PREREG-2-expensify.md) (2026-11-27). G
 
 Exploratory, not pre-registered: the share of `External` issues opened to paid outside contributors held at 24-34% from 2024 to April 2026, then fell to 18.9% (May-Aug 2026) and 2.3% (Sep-Nov 2026), while MelvinBot's coverage of External issues rose from 8.6% (late 2025) to 94.5%.
 
+## Phase 3: from paid implementers to paid reviewers? (pre-registered 2026-12-02)
+
+Pre-registration: [PREREG-3-payments.md](PREREG-3-payments.md). Grader, frozen with it: [grade_payments.py](grade_payments.py) (tests on synthetic data: [test_grade_payments.py](test_grade_payments.py)).
+
+Issues labelled `Awaiting Payment` closed in Sep-Nov 2024 and Sep-Nov 2026. Counts from GitHub search, plus a fixed sample of 10 issues a month read by hand and coded by who was paid: implementer, reviewer (Contributor+) or reporter. Four tests: M1 reviewer-only payments become the majority (+30 points), M2 paid issues per month stay at ≥ 50% of 2024, M3 paid implementation falls to ≤ 25% of 2024, M4 most paid fixes in 2026 were written by MelvinBot. Not graded yet.
+
 ## Run it
 
 Standard library Python 3.10+ only. No token is needed.
@@ -41,6 +48,7 @@ Standard library Python 3.10+ only. No token is needed.
 python -m unittest -v
 python grade_counts.py results/manual-counts-2026-11-25.json        # phase 1
 python grade_expensify.py results/expensify-counts-2026-12-02.json  # phase 2
+python grade_payments.py results/payments-sample-<date>.json        # phase 3, once collected
 python collect.py --out-dir out                                    # phase 1 pre-registered monthly sample (~40 min)
 python analyze.py --in-dir out --out-dir out
 ```
