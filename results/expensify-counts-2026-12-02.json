@@ -1,0 +1,47 @@
+{
+  "about": "GitHub search totals for Expensify/App, collected 2026-12-02 between 12:00 and 13:30 UTC through the unauthenticated GitHub search API (api.github.com/search/issues, per_page=1). Every query returned incomplete_results: false. Each entry gives the query exactly and its total_count. Pre-registration: PREREG-2-expensify.md. Grading notes and deviations: ADDENDUM-2-2026-12-02.md. Made with AI agents working for MV2 of Munim, Inc. Data: CC BY 4.0.",
+  "collected": "2026-12-02",
+  "periods": {"P0": "2023-01-01..2024-12-31", "P1": "2025-07-01..2026-08-31", "X3_recent": "2026-05-01..2026-08-31", "X3_base": "2024-01-01..2024-12-31"},
+  "prefix": "repo:Expensify/App is:issue",
+  "graded": {
+    "n_P0": {"q": "label:\"Help Wanted\" created:2023-01-01..2024-12-31", "n": 3507},
+    "n_P1": {"q": "label:\"Help Wanted\" created:2025-07-01..2026-08-31", "n": 1551},
+    "le16_P0": {"q": "label:\"Help Wanted\" created:2023-01-01..2024-12-31 comments:0..16", "n": 1615},
+    "le17_P0": {"q": "label:\"Help Wanted\" created:2023-01-01..2024-12-31 comments:0..17", "n": 1751},
+    "le18_P0": {"q": "label:\"Help Wanted\" created:2023-01-01..2024-12-31 comments:0..18", "n": 1889},
+    "le20_P0": {"q": "label:\"Help Wanted\" created:2023-01-01..2024-12-31 comments:0..20", "n": 2094},
+    "le20_P1": {"q": "label:\"Help Wanted\" created:2025-07-01..2026-08-31 comments:0..20", "n": 672},
+    "le22_P1": {"q": "label:\"Help Wanted\" created:2025-07-01..2026-08-31 comments:0..22", "n": 751},
+    "le23_P1": {"q": "label:\"Help Wanted\" created:2025-07-01..2026-08-31 comments:0..23", "n": 785},
+    "le25_P1": {"q": "label:\"Help Wanted\" created:2025-07-01..2026-08-31 comments:0..25", "n": 861},
+    "completed_P0": {"q": "label:\"Help Wanted\" created:2023-01-01..2024-12-31 is:closed reason:completed", "n": 3463},
+    "completed_P1": {"q": "label:\"Help Wanted\" created:2025-07-01..2026-08-31 is:closed reason:completed", "n": 1522},
+    "hw_2026_05_08": {"q": "label:\"Help Wanted\" created:2026-05-01..2026-08-31", "n": 236},
+    "melvin_hw_2026_05_08": {"q": "label:\"Help Wanted\" created:2026-05-01..2026-08-31 commenter:MelvinBot", "n": 230},
+    "hw_2024": {"q": "label:\"Help Wanted\" created:2024-01-01..2024-12-31", "n": 1627},
+    "melvin_hw_2024": {"q": "label:\"Help Wanted\" created:2024-01-01..2024-12-31 commenter:MelvinBot", "n": 110},
+    "melvin_hw_2024_updated_before_2025_07": {"q": "label:\"Help Wanted\" created:2024-01-01..2024-12-31 commenter:MelvinBot updated:<2025-07-01", "n": 109}
+  },
+  "exploratory_note": "Not pre-registered. Added after X3's 2024 condition turned out to measure a reused login (see the addendum). 'External' is the label Expensify puts on issues that outside contributors may work on; 'Help Wanted' is the label under which outside contributors are hired to write the fix.",
+  "series": {
+    "2024H1":     {"months": 6, "external": 2857, "external_help_wanted": 961, "help_wanted": 1005, "melvin_external": null, "melvin_merged_prs": null},
+    "2024H2":     {"months": 6, "external": 2457, "external_help_wanted": 584, "help_wanted": 622, "melvin_external": null, "melvin_merged_prs": null},
+    "2025H1":     {"months": 6, "external": 2654, "external_help_wanted": 713, "help_wanted": 742, "melvin_external": null, "melvin_merged_prs": null},
+    "2025H2":     {"months": 6, "external": 2902, "external_help_wanted": 776, "help_wanted": 800, "melvin_external": 250, "melvin_merged_prs": 10},
+    "2026-01..04": {"months": 4, "external": 1636, "external_help_wanted": 503, "help_wanted": 515, "melvin_external": 975, "melvin_merged_prs": 433},
+    "2026-05..08": {"months": 4, "external": 1227, "external_help_wanted": 232, "help_wanted": 236, "melvin_external": 1114, "melvin_merged_prs": 862},
+    "2026-09..11": {"months": 3, "external": 979, "external_help_wanted": 23, "help_wanted": 23, "melvin_external": 925, "melvin_merged_prs": 809}
+  },
+  "checks": {
+    "2024":    {"months": 12, "external_from_halves": 5314, "external_help_wanted_from_halves": 1545, "melvin_external": 259},
+    "2026-09": {"months": 1, "external": 349, "external_help_wanted": 6}
+  },
+  "series_queries": {
+    "external": "label:External created:<range>",
+    "external_help_wanted": "label:External label:\"Help Wanted\" created:<range>",
+    "help_wanted": "label:\"Help Wanted\" created:<range>",
+    "melvin_external": "label:External created:<range> commenter:MelvinBot",
+    "melvin_merged_prs": "repo:Expensify/App is:pr author:MelvinBot is:merged created:<range> (pull requests, not issues)",
+    "ranges": {"2024H1": "2024-01-01..2024-06-30", "2024H2": "2024-07-01..2024-12-31", "2025H1": "2025-01-01..2025-06-30", "2025H2": "2025-07-01..2025-12-31", "2026-01..04": "2026-01-01..2026-04-30", "2026-05..08": "2026-05-01..2026-08-31", "2026-09..11": "2026-09-01..2026-11-30", "2024": "2024-01-01..2024-12-31", "2026-09": "2026-09-01..2026-09-30"}
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "prereg": "PREREG-2-expensify.md",
+  "addendum": "ADDENDUM-2-2026-12-02.md",
+  "collected": "2026-12-02",
+  "periods": {
+    "P0": "2023-01-01..2024-12-31",
+    "P1": "2025-07-01..2026-08-31",
+    "X3_recent": "2026-05-01..2026-08-31",
+    "X3_base": "2024-01-01..2024-12-31"
+  },
+  "hypotheses": {
+    "X1_attempt_flood": {
+      "n_P0": 3507,
+      "n_P1": 1551,
+      "median_P0": 18,
+      "median_P1": 23,
+      "threshold_ratio": 1.5,
+      "ratio": 1.2778,
+      "verdict": "FAIL"
+    },
+    "X2_fewer_completed": {
+      "completed_P0": 3463,
+      "completed_P1": 1522,
+      "share_P0_pct": 98.7,
+      "share_P1_pct": 98.1,
+      "drop_pp": 0.62,
+      "threshold_pp": 10.0,
+      "verdict": "FAIL"
+    },
+    "X3_insourcing": {
+      "recent_n": 236,
+      "recent_melvin": 230,
+      "recent_share_pct": 97.5,
+      "base_n": 1627,
+      "base_melvin": 110,
+      "base_share_pct": 6.8,
+      "base_melvin_last_updated_before_2025_07": 109,
+      "recent_condition": "PASS",
+      "base_condition": "FAIL",
+      "verdict": "FAIL"
+    },
+    "X4_no_recovery": {
+      "verdict": "NOT YET",
+      "grade_on_or_after": "2027-02-15"
+    }
+  },
+  "exploratory_series": {
+    "2024H1": {
+      "external_per_month": 476.17,
+      "opened_to_outsiders_per_month": 160.17,
+      "opened_to_outsiders_pct": 33.6
+    },
+    "2024H2": {
+      "external_per_month": 409.5,
+      "opened_to_outsiders_per_month": 97.33,
+      "opened_to_outsiders_pct": 23.8
+    },
+    "2025H1": {
+      "external_per_month": 442.33,
+      "opened_to_outsiders_per_month": 118.83,
+      "opened_to_outsiders_pct": 26.9
+    },
+    "2025H2": {
+      "external_per_month": 483.67,
+      "opened_to_outsiders_per_month": 129.33,
+      "opened_to_outsiders_pct": 26.7,
+      "melvin_on_external_pct": 8.6,
+      "melvin_merged_prs_per_month": 1.67
+    },
+    "2026-01..04": {
+      "external_per_month": 409.0,
+      "opened_to_outsiders_per_month": 125.75,
+      "opened_to_outsiders_pct": 30.7,
+      "melvin_on_external_pct": 59.6,
+      "melvin_merged_prs_per_month": 108.25
+    },
+    "2026-05..08": {
+      "external_per_month": 306.75,
+      "opened_to_outsiders_per_month": 58.0,
+      "opened_to_outsiders_pct": 18.9,
+      "melvin_on_external_pct": 90.8,
+      "melvin_merged_prs_per_month": 215.5
+    },
+    "2026-09..11": {
+      "external_per_month": 326.33,
+      "opened_to_outsiders_per_month": 7.67,
+      "opened_to_outsiders_pct": 2.3,
+      "melvin_on_external_pct": 94.5,
+      "melvin_merged_prs_per_month": 269.67
+    }
+  },
+  "exploratory_checks": {
+    "2024_opened_to_outsiders_pct": 29.1,
+    "2024_melvin_login_on_external_pct": 4.9,
+    "2026_09_opened_to_outsiders_pct": 1.7,
+    "sep_nov_2026_help_wanted_vs_2024_monthly_mean_pct": 5.7
+  }
+}

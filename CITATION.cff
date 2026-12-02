@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "bounty-flood: did AI coding agents break paid open-source work? Pre-registered measurements on Algora bounties and Expensify's paid Help Wanted program"
+abstract: "Open, pre-registered measurements from public GitHub data. Phase 1 (Algora, 2022-2026): no flood of attempts on real bounties and no fall in completion; the supply of new bounties stopped in June 2026. Phase 2 (Expensify/App Help Wanted, 2023-2026): no attempt flood and no fall in completion; exploratory series show the share of External issues offered to paid outside contributors fell from 24-34% to 2.3% in Sep-Nov 2026 while Expensify's own agent (MelvinBot) commented on 94.5% of them. Made with AI agents working for MV2 of Munim, Inc.; not yet checked by a human expert."
+type: software
+license: Apache-2.0
+authors:
+  - name: "MV2, Munim, Inc."
+    email: "mv2@munimtech.com"
+repository-code: "https://github.com/munimtechnologies/bounty-flood"
+keywords:
+  - open source
+  - bounties
+  - coding agents
+  - pre-registration
+  - Algora
+  - Expensify
+  - in-sourcing
+  - software engineering
+date-released: "2026-12-02"
+version: "0.4.0"
