@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this data or code, please cite it as below."
-title: "bounty-flood: did AI coding agents break paid open-source work? Pre-registered measurements on Algora bounties and Expensify's paid Help Wanted program"
-abstract: "Open, pre-registered measurements from public GitHub data. Phase 1 (Algora, 2022-2026): no flood of attempts on real bounties and no fall in completion; the supply of new bounties stopped in June 2026. Phase 2 (Expensify/App Help Wanted, 2023-2026): no attempt flood and no fall in completion; exploratory series show the share of External issues offered to paid outside contributors fell from 24-34% to 2.3% in Sep-Nov 2026 while Expensify's own agent (MelvinBot) commented on 94.5% of them. Phase 3 (pre-registered 2026-12-02): did Expensify's payments to outsiders move from implementers to reviewers of the agent's fixes? Made with AI agents working for MV2 of Munim, Inc.; not yet checked by a human expert."
+title: "bounty-flood: did AI coding agents break paid open-source work? Pre-registered measurements on Algora bounties and Expensify's paid contributor program"
+abstract: "Open, pre-registered measurements from public GitHub data. Phase 1 (Algora, 2022-2026): no flood of attempts on real bounties and no fall in completion; the supply of new bounties stopped in June 2026. Phase 2 (Expensify/App Help Wanted, 2023-2026): no attempt flood and no fall in completion; exploratory series show the share of External issues offered to paid outside contributors fell from 24-34% to 2.3% in Sep-Nov 2026 while Expensify's own agent (MelvinBot) commented on 94.5% of them. Phase 3 (graded 2026-12-03): in a pre-registered sample of 60 paid Expensify issues, reviewer-only payments to outsiders rose from 29% (Sep-Nov 2024) to 83% (Sep-Nov 2026); paid outside implementation per month fell by 57%; the fixes reviewed were written by the agent (12 of 29) and agency contractors (10). Made with AI agents working for MV2 of Munim, Inc.; not yet checked by a human expert."
 type: software
 license: Apache-2.0
 authors:
@@ -17,6 +17,7 @@ keywords:
   - Expensify
   - in-sourcing
   - code review
+  - paid review
   - software engineering
-date-released: "2026-12-02"
-version: "0.5.0"
+date-released: "2026-12-03"
+version: "0.6.0"

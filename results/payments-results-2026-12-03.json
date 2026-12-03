@@ -1,0 +1,65 @@
+{
+  "_about": "Phase 3 verdicts (PREREG-3-payments.md), computed by hand on 2026-12-03 from results/payments-sample-2026-12-03.json following grade_payments.py exactly (there was no Python on the collecting host). test_payments_results.py checks this file against the grader's own output. CC BY 4.0.",
+  "class_counts": {
+    "A": {"IMPL": 17, "REVONLY": 7, "REPONLY": 0, "NONE": 6},
+    "B": {"IMPL": 5, "REVONLY": 24, "REPONLY": 0, "NONE": 1}
+  },
+  "descriptive": {
+    "by_month_A": {
+      "2024-09": {"IMPL": 7, "REVONLY": 2, "REPONLY": 0, "NONE": 1},
+      "2024-10": {"IMPL": 6, "REVONLY": 1, "REPONLY": 0, "NONE": 3},
+      "2024-11": {"IMPL": 4, "REVONLY": 4, "REPONLY": 0, "NONE": 2}
+    },
+    "by_month_B": {
+      "2026-09": {"IMPL": 2, "REVONLY": 7, "REPONLY": 0, "NONE": 1},
+      "2026-10": {"IMPL": 1, "REVONLY": 9, "REPONLY": 0, "NONE": 0},
+      "2026-11": {"IMPL": 2, "REVONLY": 8, "REPONLY": 0, "NONE": 0}
+    },
+    "median_outside_usd_A": 500,
+    "median_outside_usd_B": 250,
+    "n_usd_A": 23,
+    "n_usd_B": 29
+  },
+  "hypotheses": {
+    "M1_reviewer_shift": {
+      "base_A": 24,
+      "rev_share_A": 0.2917,
+      "rev_share_A_ci95": [0.1491, 0.4917],
+      "base_B": 29,
+      "rev_share_B": 0.8276,
+      "rev_share_B_ci95": [0.6545, 0.924],
+      "diff": 0.5359,
+      "verdict": "PASS"
+    },
+    "M2_money_still_flows": {
+      "label_A": 1082,
+      "label_B": 1599,
+      "phrase_A": 784,
+      "phrase_B": 1663,
+      "ratio": 1.4778,
+      "ratio_phrase": 2.1212,
+      "verdict": "INCONCLUSIVE"
+    },
+    "M3_paid_implementation_collapsed": {
+      "impl_share_A": 0.5667,
+      "impl_per_month_A": 204.3778,
+      "impl_share_B": 0.1667,
+      "impl_per_month_B": 88.8333,
+      "ratio": 0.4347,
+      "verdict": "FAIL"
+    },
+    "M4_agent_wrote_paid_fixes": {
+      "n": 29,
+      "melvin": 12,
+      "share": 0.4138,
+      "ci95": [0.2551, 0.5926],
+      "verdict": "FAIL"
+    }
+  },
+  "n_sampled": {"A": 30, "B": 30},
+  "not_pre_registered": {
+    "resolving_pr_author_type_B_paid_issues": {"melvinbot": 12, "contractor": 10, "outsider": 5, "employee": 1, "other": 1, "total": 29},
+    "resolving_pr_author_type_A_paid_issues": {"outsider": 17, "contractor": 4, "employee": 2, "other": 1, "total": 24},
+    "standard_c_plus_price": "comments in the 2026 sample say the standard job price fell from $250 to $175 for work assigned on or after 2026-09-19 (#101204, #102515, #105547, #94590)"
+  }
+}
