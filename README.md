@@ -49,6 +49,20 @@ Issues labelled `Awaiting Payment` closed in Sep-Nov 2024 (1,082) and Sep-Nov 20
 
 The paid outsider role at Expensify moved from writing fixes to reviewing them. The fixes those paid reviewers checked were written by Expensify's agent (12), agency contractors (10), paid outsiders (5) and Expensify staff (1). The standard review price fell from $250 to $175 in September 2026.
 
+## Related work
+
+Found or re-checked on 2026-12-09. These are the closest public measurements we know of. Each is a snapshot or a tool, not a pre-registered before/after test, but each adds something this repository does not have.
+
+- [sujeito-operator/bounty-trap-scan](https://github.com/sujeito-operator/bounty-trap-scan) (measured 2026-08-08 to 08-29): of 563 open issues labelled `💎 Bounty`, 91 (16.2%) ask the contributor to paste its own system prompt, and 1,055 pull requests filed at 19 priced bounties produced 4 merges. It measures the live label board, farms included in the census, at one point in time. Phase 1 here counts only issues Algora's own app acted on and compares before and after agents; the two agree that much of the apparent bounty flood sits on farms and bait repos.
+- [gr8monk3ys/bounty-scout](https://github.com/gr8monk3ys/bounty-scout): across the 60 most recently closed Expensify `Help Wanted` issues on 2026-08-30, 7 carried a payment summary, 5 of those paid a reviewer or C+, and none recorded an outside contributor as owed. That is an earlier, smaller single snapshot pointing the same way as phase 3; phase 3 adds a pre-registered before/after comparison of `Awaiting Payment` issues with every payee coded.
+- [Abdukhamid000/expensify-job-watcher](https://github.com/Abdukhamid000/expensify-job-watcher): describes the current Expensify flow (MelvinBot proposes first; `Help Wanted` only after a reviewer rejects it) and counts about 3% of External issues getting `Help Wanted` in November 2026. Phase 2 gives the series from 2024.
+- [SWE-Lancer, arXiv 2502.12115](https://arxiv.org/abs/2502.12115): a benchmark built from 1,488 of these same Expensify Upwork tasks. It asks whether models can solve them offline, not what happened to the paid program.
+- [arXiv 2606.26289](https://arxiv.org/abs/2606.26289): review depth rises 5.3% in projects that adopt coding agents. It measures activity; phase 3 measures who is paid.
+
+## What was considered next and not done
+
+A monthly time series of who Expensify pays (2024-01 to 2026-11), to date the reviewer shift against the agent's rollout and the September 2026 price cut, was considered on 2026-12-09 and not pre-registered. Expensify's payment comments change format across the period (for example a 2023 summary reads "$250 - @user" with no role named), so an automatic coder would be unreliable, and hand-coding about 280 more issues costs more than it adds. The open item is X4, graded on or after 2027-02-15.
+
 ## Run it
 
 Standard library Python 3.10+ only. No token is needed.
