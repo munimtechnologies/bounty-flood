@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this data or code, please cite it as below."
 title: "bounty-flood: did AI coding agents break paid open-source work? Pre-registered measurements on Algora bounties and Expensify's paid contributor program"
-abstract: "Open, pre-registered measurements from public GitHub data. Phase 1 (Algora, 2022-2026): no flood of attempts on real bounties and no fall in completion; the supply of new bounties stopped in June 2026. Phase 2 (Expensify/App Help Wanted, 2023-2026): no attempt flood and no fall in completion; exploratory series show the share of External issues offered to paid outside contributors fell from 24-34% to 2.3% in Sep-Nov 2026 while Expensify's own agent (MelvinBot) commented on 94.5% of them. Phase 3 (graded 2026-12-03): in a pre-registered sample of 60 paid Expensify issues, reviewer-only payments to outsiders rose from 29% (Sep-Nov 2024) to 83% (Sep-Nov 2026); paid outside implementation per month fell by 57%; the fixes reviewed were written by the agent (12 of 29) and agency contractors (10). Phase 4 (pre-registered 2026-12-29): are MelvinBot's merged fixes reverted, or named as the cause of a regression, more often than human fixes in the same repository and months? Made with AI agents working for MV2 of Munim, Inc.; not yet checked by a human expert."
+abstract: "Open, pre-registered measurements from public GitHub data. Phase 1 (Algora, 2022-2026): no flood of attempts on real bounties and no fall in completion; the supply of new bounties stopped in June 2026. Phase 2 (Expensify/App Help Wanted, 2023-2026): no attempt flood and no fall in completion; exploratory series show the share of External issues offered to paid outside contributors fell from 24-34% to 2.3% in Sep-Nov 2026 while Expensify's own agent (MelvinBot) commented on 94.5% of them. Phase 3 (graded 2026-12-03): in a pre-registered sample of 60 paid Expensify issues, reviewer-only payments to outsiders rose from 29% (Sep-Nov 2024) to 83% (Sep-Nov 2026); paid outside implementation per month fell by 57%; the fixes reviewed were written by the agent (12 of 29) and agency contractors (10). Phase 4 (graded 2026-12-29): among Expensify/App fix PRs merged Sep-Nov 2026 and followed for 28 days, MelvinBot's were reverted 3.19% of the time (18/564) against 1.75% (31/1,770) for people's, risk ratio 1.82 with the pre-registered interval just above zero (PASS; parity within 3 points FAIL). A hand check of every match found one false and seven missed reverts; corrected, 3.55% against 1.98%, risk ratio 1.79, still passing by about one revert. Made with AI agents working for MV2 of Munim, Inc.; not yet checked by a human expert."
 type: software
 license: Apache-2.0
 authors:
@@ -22,4 +22,4 @@ keywords:
   - regressions
   - software engineering
 date-released: "2026-12-29"
-version: "0.7.0"
+version: "0.8.0"
